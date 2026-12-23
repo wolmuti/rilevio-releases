@@ -15,7 +15,7 @@ Scegli in base a dove vuoi installarlo. Al primo accesso dal browser crei l'uten
 | **Windows** (PC o server) | Scarica `Rilevio-<versione>-setup.exe` dall'[ultima versione](https://github.com/wolmuti/rilevio-releases/releases/latest) e avvialo. |
 | **Macchina virtuale** (VMware, Hyper-V, Proxmox, VirtualBox) | Scarica dall'[ultima versione](https://github.com/wolmuti/rilevio-releases/releases/latest) il file `.ova` (VMware, VirtualBox), `-hyperv.zip` (Hyper-V) o `.qcow2` (Proxmox, KVM), importalo e accendi la macchina: la console mostra l'indirizzo da aprire. |
 | **Linux con Docker** (server, VM, Raspberry Pi) | `curl -fsSL https://github.com/wolmuti/rilevio-releases/releases/latest/download/install.sh \| sudo sh` |
-| **NAS** (Synology, QNAP) o Portainer | Scarica [`docker-compose-nas.yml`](https://github.com/wolmuti/rilevio-releases/releases/latest/download/docker-compose-nas.yml) e incollalo così com'è come nuovo progetto in Container Manager / Container Station / Portainer. Poi apri `http://<indirizzo-del-NAS>:8090`. |
+| **NAS** (Synology, QNAP) o Portainer | Scarica [`docker-compose-nas.yml`](https://github.com/wolmuti/rilevio-releases/releases/latest/download/docker-compose-nas.yml) e incollalo così com'è come nuovo progetto in Container Manager / Container Station / Portainer. Poi apri `http://<indirizzo-del-NAS>:8090`. Per tenere i dati in una cartella tua (visibile e da salvare con il backup del NAS) usa invece [`docker-compose-nas-cartella.yml`](https://github.com/wolmuti/rilevio-releases/releases/latest/download/docker-compose-nas-cartella.yml). Passo per passo: [guida PDF](https://github.com/wolmuti/rilevio-releases/releases/latest/download/Guida-Rilevio-NAS.pdf). |
 
 ## Aggiornamento
 
